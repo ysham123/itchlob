@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+cpp/itch_replay
+build/
+dist/
+.DS_Store
+.claude/
