@@ -1,10 +1,34 @@
-# itch-lob
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="itch-lob — NASDAQ TotalView-ITCH 5.0 feed handler, L3 book & C++20 matching engine" width="100%" />
+</p>
 
-NASDAQ TotalView-ITCH 5.0 feed handler, L3 order book reconstruction, and a
-price-time priority matching engine. A dependency-free Python reference
-implementation defines the semantics; a C++20 core reproduces them and is
-held to that contract by parity tests that replay identical event streams
-through both and compare every fill.
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-20-0F172A?style=flat-square&logo=cplusplus&logoColor=10B981" alt="C++20" />
+  <img src="https://img.shields.io/badge/Python-Reference_Spec-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/Protocol-NASDAQ_ITCH_5.0-0F172A?style=flat-square" alt="ITCH 5.0" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F172A?style=flat-square" alt="License: MIT" /></a>
+</p>
+
+<p align="center">
+  <a href="#quickstart">Quickstart</a> ·
+  <a href="#components">Components</a> ·
+  <a href="#parity-testing">Parity testing</a> ·
+  <a href="#benchmarks">Benchmarks</a> ·
+  <a href="#design-notes">Design notes</a> ·
+  <a href="https://github.com/ysham123/Real-time-market-data-dashboard">Live Dashboard UI</a>
+</p>
+
+---
+
+NASDAQ TotalView-ITCH 5.0 feed handler, L3 order book reconstruction, and a price-time priority matching engine. A dependency-free Python reference implementation defines the semantics; a C++20 core reproduces them and is held to that contract by parity tests that replay identical event streams through both and compare every fill.
+
+```mermaid
+flowchart LR
+    F["ITCH 5.0 Stream<br/>raw / .gz / synthetic"] --> P1["Python Reference<br/>parser → L3 book → engine"]
+    F --> P2["C++20 Native Core<br/>zero-copy → flat ladder"]
+    P1 --> V{"Fill-for-Fill<br/>Parity Tests"}
+    P2 --> V
+```
 
 ```
 src/itchlob/            Python reference implementation

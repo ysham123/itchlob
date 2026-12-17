@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">itch-lob — ITCH 5.0 feed handler, L3 book &amp; matching engine.</title>
+  <desc id="desc">ITCH 5.0 feed handler, L3 book &amp; matching engine. Dependency-free Python reference spec paired with a zero-copy C++20 core verified by fill-for-fill parity tests.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C10"/>
+      <stop offset="55%" stop-color="#0C141C"/>
+      <stop offset="100%" stop-color="#101924"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="84%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#F43F5E" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0C141C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="300" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="300" rx="20" fill="url(#aura)"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="52" y="34" width="436" height="28" rx="14" fill="#1E293B" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
+    <circle cx="69" cy="48" r="3.8" fill="#10B981"/>
+    <text x="82" y="52" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">NASDAQ TOTALVIEW-ITCH 5.0 · C++20 MATCHING ENGINE</text>
+
+    <text x="50" y="130" fill="#F8FAFC" font-size="62" font-weight="800" letter-spacing="-1.8">itch-lob</text>
+
+    <rect x="52" y="146" width="58" height="3.5" rx="1.75" fill="#10B981"/>
+    <rect x="118" y="146" width="28" height="3.5" rx="1.75" fill="#F43F5E"/>
+
+    <text x="52" y="186" fill="#E2E8F0" font-size="19.5" font-weight="600" letter-spacing="-0.2">ITCH 5.0 feed handler, L3 book &amp; matching engine.</text>
+    <text x="52" y="214" fill="#94A3B8" font-size="14.5" font-weight="400">Dependency-free Python reference spec paired with a zero-copy C++20 core verified by fill-for-fill parity tests.</text>
+
+    <text x="52" y="264" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="0.8">C++20  ·  PYBIND11  ·  PRICE-TIME PRIORITY  ·  PARITY VERIFIED</text>
+  </g>
+
+  <g transform="translate(1035 150)">
+    <!-- Bid levels (emerald, left) -->
+    <rect x="-126" y="-58" width="96" height="16" rx="3" fill="#10B981" fill-opacity="0.28" stroke="#10B981" stroke-opacity="0.5"/>
+    <rect x="-126" y="-34" width="76" height="16" rx="3" fill="#10B981" fill-opacity="0.44"/>
+    <rect x="-126" y="-10" width="54" height="16" rx="3" fill="#10B981" fill-opacity="0.65"/>
+    <rect x="-126" y="14" width="112" height="16" rx="3" fill="#10B981" fill-opacity="0.34"/>
+    <rect x="-126" y="38" width="84" height="16" rx="3" fill="#10B981" fill-opacity="0.22"/>
+    <!-- Spread divider -->
+    <line x1="0" y1="-72" x2="0" y2="72" stroke="#64748B" stroke-dasharray="4 4" stroke-width="1.5"/>
+    <text x="-28" y="-78" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">L3 SPREAD</text>
+    <!-- Ask levels (rose, right) -->
+    <rect x="14" y="-58" width="64" height="16" rx="3" fill="#F43F5E" fill-opacity="0.65"/>
+    <rect x="14" y="-34" width="88" height="16" rx="3" fill="#F43F5E" fill-opacity="0.46"/>
+    <rect x="14" y="-10" width="110" height="16" rx="3" fill="#F43F5E" fill-opacity="0.32" stroke="#F43F5E" stroke-opacity="0.5"/>
+    <rect x="14" y="14" width="72" height="16" rx="3" fill="#F43F5E" fill-opacity="0.26"/>
+    <rect x="14" y="38" width="98" height="16" rx="3" fill="#F43F5E" fill-opacity="0.20"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="19.25" fill="none" stroke="#334155" stroke-opacity="0.72" stroke-width="1.5"/>
+</svg>
